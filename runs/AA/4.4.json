@@ -29452,93 +29452,6 @@
       "p4_superimp": 1
     },
     {
-      "id": "run_1m8z83e",
-      "author_name": "凉茶miss",
-      "is_anonymous": false,
-      "season": "4.4",
-      "mode": "Anomaly Arbitration",
-      "boss_name": "Murata Graphia, Founding Artist (Plight)",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://b23.tv/a0NSdcT",
-      "video_date": "2026-07-19T10:35:54.000Z",
-      "metric_value": 0,
-      "action_value": 155,
-      "total_limited_5star_count": 41,
-      "total_standard_5star_count": 0,
-      "display_flags": [
-        "firewall"
-      ],
-      "scheduled_submission": false,
-      "video_collaborators": [
-        {
-          "platform": "bilibili",
-          "name": "凉茶Miss",
-          "role": "UP主",
-          "url": "https://space.bilibili.com/1846647197",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/8ffee6e2c1bc7a898df82bc315b74e28837f45ef.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "Aya-Cyrene",
-          "role": "参演",
-          "url": "https://space.bilibili.com/1723570577",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/59974297e378ecf85a8b0875ae5fba2ce92056eb.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "云华Lyric",
-          "role": "调教",
-          "url": "https://space.bilibili.com/509422335",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/bdca673dc5a9d057e7dfbecab0eee2a7dda50dc9.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "元气小吴欧耶",
-          "role": "参演",
-          "url": "https://space.bilibili.com/1652920894",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/1c5e4ed93abcf900365d938c89b574347a1797c2.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "小风-QAQ",
-          "role": "舞者",
-          "url": "https://space.bilibili.com/341594902",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/67fd239b4500b9cf02199cccbb0618362678b22f.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "原理置换",
-          "role": "合剪",
-          "url": "https://space.bilibili.com/2033194773",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/9a5513cc0358368216be84ce47510f8b20308445.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "心痕xy",
-          "role": "合舞",
-          "url": "https://space.bilibili.com/507374029",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/0023e884d92113c937c6199a216f73beff8e5c92.jpg"
-        }
-      ],
-      "p1_char": "Cyrene",
-      "p1_eidolon": 6,
-      "p1_lc": "This Love, Forever",
-      "p1_superimp": 5,
-      "p2_char": "Evernight",
-      "p2_eidolon": 6,
-      "p2_lc": "To Evernight's Stars",
-      "p2_superimp": 5,
-      "p3_char": "Trailblazer (Remembrance)",
-      "p3_eidolon": 6,
-      "p3_lc": "This Love, Forever",
-      "p3_superimp": 5,
-      "p4_char": "Hyacine",
-      "p4_eidolon": 6,
-      "p4_lc": "Long May Rainbows Adorn the Sky",
-      "p4_superimp": 5
-    },
-    {
       "id": "run_1tc5dxj",
       "author_name": "Careless Penguin",
       "is_anonymous": false,
@@ -34845,49 +34758,6 @@
       "p4_eidolon": 0,
       "p4_lc": "Long May Rainbows Adorn the Sky",
       "p4_superimp": 1
-    },
-    {
-      "id": "run_vdrt8e",
-      "author_name": "凉茶miss",
-      "is_anonymous": false,
-      "season": "4.4",
-      "mode": "Anomaly Arbitration",
-      "boss_name": "Murata Graphia, Founding Artist (Plight)",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://b23.tv/rb74wex",
-      "video_date": "2026-07-17T03:35:56.000Z",
-      "metric_value": 0,
-      "action_value": 75,
-      "total_limited_5star_count": 48,
-      "total_standard_5star_count": 0,
-      "display_flags": [],
-      "scheduled_submission": false,
-      "video_collaborators": [
-        {
-          "platform": "bilibili",
-          "name": "saaya233",
-          "role": "UP主",
-          "url": "https://space.bilibili.com/72371719",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/eb101ef90ebc4e9bf79f65312a22ebac84946700.jpg"
-        }
-      ],
-      "p1_char": "Phainon",
-      "p1_eidolon": 6,
-      "p1_lc": "Thus Burns the Dawn",
-      "p1_superimp": 5,
-      "p2_char": "Cyrene",
-      "p2_eidolon": 6,
-      "p2_lc": "This Love, Forever",
-      "p2_superimp": 5,
-      "p3_char": "Cerydra",
-      "p3_eidolon": 6,
-      "p3_lc": "Epoch Etched in Golden Blood",
-      "p3_superimp": 5,
-      "p4_char": "Sparkle",
-      "p4_eidolon": 6,
-      "p4_lc": "If Time Were a Flower",
-      "p4_superimp": 5
     },
     {
       "id": "run_ko14f4",
@@ -54317,77 +54187,6 @@
       "p4_superimp": 5
     },
     {
-      "id": "run_5b2sau",
-      "author_name": "凉茶Miss",
-      "is_anonymous": false,
-      "season": "4.4",
-      "mode": "Anomaly Arbitration",
-      "boss_name": "Murata Graphia, Founding Artist (Plight)",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://b23.tv/leks9dw",
-      "video_date": "2026-07-16T06:43:55.000Z",
-      "metric_value": 0,
-      "action_value": 85,
-      "total_limited_5star_count": 48,
-      "total_standard_5star_count": 0,
-      "display_flags": [],
-      "scheduled_submission": false,
-      "video_collaborators": [
-        {
-          "platform": "bilibili",
-          "name": "凉茶Miss",
-          "role": "UP主",
-          "url": "https://space.bilibili.com/1846647197",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/8ffee6e2c1bc7a898df82bc315b74e28837f45ef.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "七木氵nana",
-          "role": "作曲",
-          "url": "https://space.bilibili.com/302237435",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/3262efe6e87b147b84a63f428a82fc9def361047.webp"
-        },
-        {
-          "platform": "bilibili",
-          "name": "心痕xy",
-          "role": "参演",
-          "url": "https://space.bilibili.com/507374029",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/0023e884d92113c937c6199a216f73beff8e5c92.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "小风-QAQ",
-          "role": "演唱",
-          "url": "https://space.bilibili.com/341594902",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/67fd239b4500b9cf02199cccbb0618362678b22f.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "t0级路边小白lover",
-          "role": "参演",
-          "url": "https://space.bilibili.com/3546590493018752",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/4d12ce949020fb26ba301b3d14c1951f4e776d0e.jpg"
-        }
-      ],
-      "p1_char": "Phainon",
-      "p1_eidolon": 6,
-      "p1_lc": "Thus Burns the Dawn",
-      "p1_superimp": 5,
-      "p2_char": "Cyrene",
-      "p2_eidolon": 6,
-      "p2_lc": "This Love, Forever",
-      "p2_superimp": 5,
-      "p3_char": "Sparkle",
-      "p3_eidolon": 6,
-      "p3_lc": "If Time Were a Flower",
-      "p3_superimp": 5,
-      "p4_char": "Cerydra",
-      "p4_eidolon": 6,
-      "p4_lc": "Epoch Etched in Golden Blood",
-      "p4_superimp": 5
-    },
-    {
       "id": "run_1mlo5j5",
       "author_name": "糊涂捏不糊涂",
       "is_anonymous": false,
@@ -58355,86 +58154,6 @@
       "p4_superimp": 3
     },
     {
-      "id": "run_1i1999l",
-      "author_name": "凉茶miss",
-      "is_anonymous": false,
-      "season": "4.4",
-      "mode": "Anomaly Arbitration",
-      "boss_name": "Murata Graphia, Founding Artist (Plight)",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://b23.tv/Iu8lrQM",
-      "video_date": "2026-08-08T02:00:00.000Z",
-      "metric_value": 0,
-      "action_value": 134,
-      "total_limited_5star_count": 48,
-      "total_standard_5star_count": 0,
-      "display_flags": [
-        "firewall"
-      ],
-      "scheduled_submission": false,
-      "video_collaborators": [
-        {
-          "platform": "bilibili",
-          "name": "凉茶Miss",
-          "role": "UP主",
-          "url": "https://space.bilibili.com/1846647197",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/8ffee6e2c1bc7a898df82bc315b74e28837f45ef.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "Hale雨矢",
-          "role": "参演",
-          "url": "https://space.bilibili.com/1629566",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/8a15cedd5e2549392e5a70983e13a9e65480db43.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "原理置换",
-          "role": "参演",
-          "url": "https://space.bilibili.com/2033194773",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/9a5513cc0358368216be84ce47510f8b20308445.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "带带华华啊",
-          "role": "导演",
-          "url": "https://space.bilibili.com/673399966",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/8cbf81dd4dcc5a787b37345fa432a4cf38e13545.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "小风-QAQ",
-          "role": "主演",
-          "url": "https://space.bilibili.com/341594902",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/67fd239b4500b9cf02199cccbb0618362678b22f.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "肆季----活人微死版",
-          "role": "填词",
-          "url": "https://space.bilibili.com/519424799",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/592eb495418373a3a6c355b25f4db695be443bcb.jpg"
-        }
-      ],
-      "p1_char": "Tribbie",
-      "p1_eidolon": 6,
-      "p1_lc": "If Time Were a Flower",
-      "p1_superimp": 5,
-      "p2_char": "Mortenax Blade",
-      "p2_eidolon": 6,
-      "p2_lc": "Reforged in Hellfire",
-      "p2_superimp": 5,
-      "p3_char": "Cyrene",
-      "p3_eidolon": 6,
-      "p3_lc": "This Love, Forever",
-      "p3_superimp": 5,
-      "p4_char": "Dan Heng • Permansor Terrae",
-      "p4_eidolon": 6,
-      "p4_lc": "Though Worlds Apart",
-      "p4_superimp": 5
-    },
-    {
       "id": "run_1tjz1u0",
       "author_name": "向千澄Sumi",
       "is_anonymous": false,
@@ -59009,101 +58728,6 @@
       "p4_char": "Trailblazer (Remembrance)",
       "p4_eidolon": 6,
       "p4_lc": "Fly Into a Pink Tomorrow",
-      "p4_superimp": 5
-    },
-    {
-      "id": "run_m6jj92",
-      "author_name": "凉茶miss",
-      "is_anonymous": false,
-      "season": "4.4",
-      "mode": "Anomaly Arbitration",
-      "boss_name": "Murata Graphia, Founding Artist (Plight)",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://b23.tv/0pPF1AX",
-      "video_date": "2026-08-10T00:00:00.000Z",
-      "metric_value": 0,
-      "action_value": 33,
-      "total_limited_5star_count": 43,
-      "total_standard_5star_count": 0,
-      "display_flags": [
-        "revive",
-        "firewall"
-      ],
-      "scheduled_submission": false,
-      "video_collaborators": [
-        {
-          "platform": "bilibili",
-          "name": "凉茶Miss",
-          "role": "UP主",
-          "url": "https://space.bilibili.com/1846647197",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/8ffee6e2c1bc7a898df82bc315b74e28837f45ef.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "糊涂捏不糊涂",
-          "role": "策划",
-          "url": "https://space.bilibili.com/34330543",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/23d63095f874796a7783ba07b9ce4359667ff07c.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "Hale雨矢",
-          "role": "参演",
-          "url": "https://space.bilibili.com/1629566",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/8a15cedd5e2549392e5a70983e13a9e65480db43.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "原理置换",
-          "role": "配音",
-          "url": "https://space.bilibili.com/2033194773",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/9a5513cc0358368216be84ce47510f8b20308445.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "洛河Lohana",
-          "role": "后期",
-          "url": "https://space.bilibili.com/500240690",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/169eda067116adc25f6d3d4999951955bb10e99f.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "肆季----活人微死版",
-          "role": "演唱",
-          "url": "https://space.bilibili.com/519424799",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/592eb495418373a3a6c355b25f4db695be443bcb.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "T0级飞霄lover",
-          "role": "参演",
-          "url": "https://space.bilibili.com/1117634475",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/8cb8a169c815caaea810a3baac368500c18c3820.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "纸飞机上的梦",
-          "role": "合舞",
-          "url": "https://space.bilibili.com/90930114",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/28633d3de0cd176830e97bc8066025e131d66fc2.jpg"
-        }
-      ],
-      "p1_char": "Ashveil",
-      "p1_eidolon": 6,
-      "p1_lc": "The Finale of a Lie",
-      "p1_superimp": 5,
-      "p2_char": "Feixiao",
-      "p2_eidolon": 6,
-      "p2_lc": "Worrisome, Blissful",
-      "p2_superimp": 5,
-      "p3_char": "Mortenax Blade",
-      "p3_eidolon": 6,
-      "p3_lc": "Before the Tutorial Mission Starts",
-      "p3_superimp": 5,
-      "p4_char": "Tribbie",
-      "p4_eidolon": 6,
-      "p4_lc": "If Time Were a Flower",
       "p4_superimp": 5
     },
     {
@@ -61027,44 +60651,6 @@
       "p4_superimp": 3
     },
     {
-      "id": "run_1c7p778",
-      "author_name": "凉茶miss",
-      "is_anonymous": false,
-      "season": "4.4",
-      "mode": "Anomaly Arbitration",
-      "boss_name": "Murata Graphia, Founding Artist (Plight)",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://b23.tv/x1r0ZBD",
-      "video_date": "2026-08-14T00:30:00.000Z",
-      "metric_value": 0,
-      "action_value": 31,
-      "total_limited_5star_count": 48,
-      "total_standard_5star_count": 0,
-      "display_flags": [
-        "revive",
-        "firewall"
-      ],
-      "scheduled_submission": false,
-      "video_collaborators": [],
-      "p1_char": "Acheron",
-      "p1_eidolon": 6,
-      "p1_lc": "Along the Passing Shore",
-      "p1_superimp": 5,
-      "p2_char": "Ashveil",
-      "p2_eidolon": 6,
-      "p2_lc": "The Finale of a Lie",
-      "p2_superimp": 5,
-      "p3_char": "Tribbie",
-      "p3_eidolon": 6,
-      "p3_lc": "If Time Were a Flower",
-      "p3_superimp": 5,
-      "p4_char": "Mortenax Blade",
-      "p4_eidolon": 6,
-      "p4_lc": "Lies Dance on the Breeze",
-      "p4_superimp": 5
-    },
-    {
       "id": "run_zljqd6",
       "author_name": "skyfly886",
       "is_anonymous": false,
@@ -61705,6 +61291,6 @@
       "p4_superimp": 5
     }
   ],
-  "count": 1463,
-  "updatedAt": "2026-09-30T19:27:46.658Z"
+  "count": 1457,
+  "updatedAt": "2026-11-19T02:37:58.513Z"
 }

@@ -783,51 +783,6 @@
       "p4_superimp": 5
     },
     {
-      "id": "run_1mbtrzt",
-      "author_name": "vie",
-      "is_anonymous": false,
-      "season": "4.4",
-      "mode": "Memory of Chaos",
-      "boss_name": "Harbinger of Death",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://youtu.be/cRaJPiY2S_Y",
-      "video_date": "2026-09-02T03:43:32Z",
-      "metric_value": 0,
-      "action_value": null,
-      "total_limited_5star_count": 7,
-      "total_standard_5star_count": 0,
-      "display_flags": [
-        "firewall"
-      ],
-      "scheduled_submission": false,
-      "video_collaborators": [
-        {
-          "platform": "youtube",
-          "name": "vie",
-          "role": "Uploader",
-          "url": "https://www.youtube.com/@vivietzu",
-          "avatarUrl": "https://yt3.googleusercontent.com/UbKjIzwsZv-VBqQRvFfjEVJI8zXZ2X5WLkluj4AiuHFr5vuNdEyHTOkWVhwbE-ouCvafHPCltA=s900-c-k-c0x00ffffff-no-rj"
-        }
-      ],
-      "p1_char": "Acheron",
-      "p1_eidolon": 0,
-      "p1_lc": "Boundless Choreo",
-      "p1_superimp": 5,
-      "p2_char": "Ashveil",
-      "p2_eidolon": 0,
-      "p2_lc": "Race to the Horizon",
-      "p2_superimp": 5,
-      "p3_char": "Robin • Summeretto",
-      "p3_eidolon": 2,
-      "p3_lc": "Memory's Curtain Never Falls",
-      "p3_superimp": 5,
-      "p4_char": "Mortenax Blade",
-      "p4_eidolon": 1,
-      "p4_lc": "Before the Tutorial Mission Starts",
-      "p4_superimp": 5
-    },
-    {
       "id": "run_6c4ii0",
       "author_name": "Stardust Warrior",
       "is_anonymous": false,
@@ -46166,6 +46121,51 @@
       "p4_superimp": 1
     },
     {
+      "id": "run_1mbtrzt",
+      "author_name": "mei",
+      "is_anonymous": false,
+      "season": "4.4",
+      "mode": "Memory of Chaos",
+      "boss_name": "Harbinger of Death",
+      "linked_run_id": null,
+      "subcategory": "0-Cycle",
+      "video_url": "https://youtu.be/cRaJPiY2S_Y",
+      "video_date": "2026-09-02T03:43:32Z",
+      "metric_value": 0,
+      "action_value": null,
+      "total_limited_5star_count": 7,
+      "total_standard_5star_count": 0,
+      "display_flags": [
+        "firewall"
+      ],
+      "scheduled_submission": false,
+      "video_collaborators": [
+        {
+          "platform": "youtube",
+          "name": "vie",
+          "role": "Uploader",
+          "url": "https://www.youtube.com/@vivietzu",
+          "avatarUrl": "https://yt3.googleusercontent.com/UbKjIzwsZv-VBqQRvFfjEVJI8zXZ2X5WLkluj4AiuHFr5vuNdEyHTOkWVhwbE-ouCvafHPCltA=s900-c-k-c0x00ffffff-no-rj"
+        }
+      ],
+      "p1_char": "Acheron",
+      "p1_eidolon": 0,
+      "p1_lc": "Boundless Choreo",
+      "p1_superimp": 5,
+      "p2_char": "Ashveil",
+      "p2_eidolon": 0,
+      "p2_lc": "Race to the Horizon",
+      "p2_superimp": 5,
+      "p3_char": "Robin • Summeretto",
+      "p3_eidolon": 2,
+      "p3_lc": "Memory's Curtain Never Falls",
+      "p3_superimp": 5,
+      "p4_char": "Mortenax Blade",
+      "p4_eidolon": 1,
+      "p4_lc": "Before the Tutorial Mission Starts",
+      "p4_superimp": 5
+    },
+    {
       "id": "run_xtxe0s",
       "author_name": "Totsukaッ",
       "is_anonymous": false,
@@ -49868,5 +49868,5 @@
     }
   ],
   "count": 1121,
-  "updatedAt": "2026-09-30T19:28:15.545Z"
+  "updatedAt": "2026-11-19T02:38:42.242Z"
 }

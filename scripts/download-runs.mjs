@@ -7,10 +7,10 @@ const runsRoot = join(root, "runs");
 const endpoint = "https://theherta.com/api/archive/submissions";
 
 const collections = [
-  { directory: "AA", mode: "Anomaly Arbitration", versions: versionsBetween("3.6", "4.6") },
+  { directory: "AA", mode: "Anomaly Arbitration", versions: versionsBetween("3.6", "4.7") },
   { directory: "PF", mode: "Pure Fiction", versions: versionsBetween("3.3", "4.6") },
-  { directory: "AS", mode: "Apocalyptic Shadow", versions: versionsBetween("3.2", "4.6") },
-  { directory: "MOC", mode: "Memory of Chaos", versions: versionsBetween("3.0", "4.6") },
+  { directory: "AS", mode: "Apocalyptic Shadow", versions: versionsBetween("3.2", "4.7") },
+  { directory: "MOC", mode: "Memory of Chaos", versions: versionsBetween("3.0", "4.7") },
 ];
 
 const options = parseArguments(process.argv.slice(2));
@@ -58,6 +58,10 @@ async function downloadCollection(collection, version) {
   const output = options.boss ? await mergeBossRuns(destination, data, options.boss) : data;
   if (!output) {
     console.log(`  Sin runs de "${options.boss}"; archivo sin cambios.`);
+    return;
+  }
+  if (!output.items.length && (await readExistingCollection(destination)).items.length) {
+    console.log("  El archivo remoto devolvió cero runs; se conserva la colección local.");
     return;
   }
   const persistedOutput = { ...output, updatedAt: new Date().toISOString() };

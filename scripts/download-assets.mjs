@@ -15,6 +15,7 @@ const sourceNameAliases = {
   character: {},
   lightCone: {
     "Dance Dance Dance": "Dance! Dance! Dance!",
+    "To Evernights Stars": "To Evernight's Stars",
   },
 };
 const sourceIdAliases = {

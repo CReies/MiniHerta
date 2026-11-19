@@ -29866,105 +29866,6 @@
       "p4_superimp": 5
     },
     {
-      "id": "run_1j7402a",
-      "author_name": "凉茶miss",
-      "is_anonymous": false,
-      "season": "4.1",
-      "mode": "Anomaly Arbitration",
-      "boss_name": "King Pom-Pom (Plight)",
-      "linked_run_id": null,
-      "subcategory": "0-Cycle",
-      "video_url": "https://www.bilibili.com/video/BV118SXBjEeC/?spm_id_from=333.337.search-card.all.click&vd_source=9a25b7b4b5850ad116f26c784ffc8545",
-      "video_date": "2026-04-06T00:15:11+08:00",
-      "metric_value": 0,
-      "action_value": 287,
-      "total_limited_5star_count": 44,
-      "total_standard_5star_count": 0,
-      "display_flags": [],
-      "scheduled_submission": false,
-      "video_collaborators": [
-        {
-          "platform": "bilibili",
-          "name": "凉茶Miss",
-          "role": "UP主",
-          "url": "https://space.bilibili.com/1846647197",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/8ffee6e2c1bc7a898df82bc315b74e28837f45ef.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "原理置换",
-          "role": "封面设计",
-          "url": "https://space.bilibili.com/2033194773",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/9a5513cc0358368216be84ce47510f8b20308445.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "安雅超级凶",
-          "role": "后期",
-          "url": "https://space.bilibili.com/10833955",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/7b94a8296d9bf5000ba9fc0b3a054f34c32c58ce.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "七木氵nana",
-          "role": "演唱",
-          "url": "https://space.bilibili.com/302237435",
-          "avatarUrl": "https://i2.hdslb.com/bfs/face/3262efe6e87b147b84a63f428a82fc9def361047.webp"
-        },
-        {
-          "platform": "bilibili",
-          "name": "纸飞机上的梦",
-          "role": "作词",
-          "url": "https://space.bilibili.com/90930114",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/28633d3de0cd176830e97bc8066025e131d66fc2.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "元气小吴欧耶",
-          "role": "混音",
-          "url": "https://space.bilibili.com/1652920894",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/1c5e4ed93abcf900365d938c89b574347a1797c2.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "苏黎狸",
-          "role": "编曲",
-          "url": "https://space.bilibili.com/607489429",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/b20c90ffb3fd1dc2c77645456eb4f0d6e15c8676.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "枪离神殇",
-          "role": "编剧",
-          "url": "https://space.bilibili.com/525622596",
-          "avatarUrl": "https://i0.hdslb.com/bfs/face/b18ffce0ddad51d3de8e35fcdcb0e542c6822e66.jpg"
-        },
-        {
-          "platform": "bilibili",
-          "name": "夜空Akivili",
-          "role": "合剪",
-          "url": "https://space.bilibili.com/384388",
-          "avatarUrl": "https://i1.hdslb.com/bfs/face/f19bbb27f78e60df09aab5389100c79d0e17f646.jpg"
-        }
-      ],
-      "p1_char": "Feixiao",
-      "p1_eidolon": 6,
-      "p1_lc": "Baptism of Pure Thought",
-      "p1_superimp": 1,
-      "p2_char": "Ashveil",
-      "p2_eidolon": 6,
-      "p2_lc": "The Finale of a Lie",
-      "p2_superimp": 5,
-      "p3_char": "Dan Heng • Permansor Terrae",
-      "p3_eidolon": 6,
-      "p3_lc": "Though Worlds Apart",
-      "p3_superimp": 5,
-      "p4_char": "Tribbie",
-      "p4_eidolon": 6,
-      "p4_lc": "If Time Were a Flower",
-      "p4_superimp": 5
-    },
-    {
       "id": "run_1vzxgiz",
       "author_name": "是丘丘人ya",
       "is_anonymous": false,
@@ -36024,6 +35925,6 @@
       "p4_superimp": 5
     }
   ],
-  "count": 854,
-  "updatedAt": "2026-09-30T19:27:43.544Z"
+  "count": 853,
+  "updatedAt": "2026-11-19T02:37:17.316Z"
 }
