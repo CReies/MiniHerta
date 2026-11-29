@@ -11555,6 +11555,41 @@
       "p4_superimp": 5
     },
     {
+      "id": "run_ihk04l",
+      "author_name": "微恋雨淅淅",
+      "is_anonymous": false,
+      "season": "4.6",
+      "mode": "Memory of Chaos",
+      "boss_name": "SparxiConOfficial",
+      "linked_run_id": null,
+      "subcategory": "0-Cycle",
+      "video_url": "https://www.bilibili.com/video/BV1CzHF6wEQz/",
+      "video_date": "2026-11-22T09:03:43.605Z",
+      "metric_value": 0,
+      "action_value": null,
+      "total_limited_5star_count": 3,
+      "total_standard_5star_count": 0,
+      "display_flags": [],
+      "scheduled_submission": false,
+      "video_collaborators": [],
+      "p1_char": "Seele",
+      "p1_eidolon": 0,
+      "p1_lc": "Cruising in the Stellar Sea",
+      "p1_superimp": 5,
+      "p2_char": "Mortenax Blade",
+      "p2_eidolon": 0,
+      "p2_lc": "Resolution Shines As Pearls of Sweat",
+      "p2_superimp": 5,
+      "p3_char": "Trailblazer (Remembrance)",
+      "p3_eidolon": 6,
+      "p3_lc": "Fly Into a Pink Tomorrow",
+      "p3_superimp": 5,
+      "p4_char": "Robin • Summeretto",
+      "p4_eidolon": 0,
+      "p4_lc": "The Story's Next Page",
+      "p4_superimp": 5
+    },
+    {
       "id": "run_1se5ggi",
       "author_name": "希了喵喵",
       "is_anonymous": false,
@@ -28610,6 +28645,6 @@
       "p4_superimp": 5
     }
   ],
-  "count": 679,
-  "updatedAt": "2026-11-19T02:38:42.723Z"
+  "count": 680,
+  "updatedAt": "2026-11-29T06:23:52.922Z"
 }
